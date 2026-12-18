@@ -1,0 +1,12 @@
+{
+  "name": "Text to speech voices",
+  "author": "Text To speech",
+  "description": "Tts",
+  "extensionId": "ext_mxtafh0c_wmny",
+  "extensionFile": "extension.js",
+  "iconFile": "icon.webp",
+  "docsURI": "",
+  "sampleProject": "",
+  "reviewStatus": "unreviewed",
+  "uploadDate": "2026-12-18T17:54:24.777Z"
+}
