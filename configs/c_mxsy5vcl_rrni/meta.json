@@ -1,0 +1,22 @@
+{
+  "name": "scratch+",
+  "author": "xxl",
+  "description": "一个scratch主题，但是开启了一些Rw设置",
+  "theme": {
+    "gui": "dark",
+    "accent": {
+      "name": "pale blue",
+      "color": "#3C7699"
+    },
+    "isDark": true,
+    "displayName": "深色",
+    "username": "player6553"
+  },
+  "accent": {
+    "name": "pale blue",
+    "color": "#3C7699"
+  },
+  "isDark": true,
+  "uploadDate": "2026-12-18T12:11:00.993Z",
+  "id": "c_mxsy5vcl_rrni"
+}
