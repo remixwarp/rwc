@@ -1,0 +1,12 @@
+{
+  "name": "24000",
+  "author": "Wonderland number TEXT TO SPEECH",
+  "description": "Lead is a metalloid, which is common for the elements towards the right and bottom of the periodic table.  It has some properties like a proper metal (like electric conductivity, though it's usually significantly worse than a good metal), and some properties like a semiconductor or insulator, like the bonds it will form will not be quite covalent or ionic.  Other metalloids are tin, antimony, tellurium, bismuth, and mercury.  Lead is particularly plentiful, being the heaviest stable element and the end product of multiple radioactive decay chains.  It is somewhat inert which is partially due to the relativistic effects that makes it more corrosion resistant.  It is also easy to reduce, for example through carbothermic reduction, which resulted it being widely available in antiquity.",
+  "extensionId": "ext_mxtbvigy_hqrn",
+  "extensionFile": "extension.js",
+  "iconFile": "icon.png",
+  "docsURI": "tts",
+  "sampleProject": "uhg",
+  "reviewStatus": "unreviewed",
+  "uploadDate": "2026-12-18T18:34:52.984Z"
+}
