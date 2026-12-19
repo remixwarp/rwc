@@ -1,0 +1,12 @@
+{
+  "name": "Re",
+  "author": "Roai",
+  "description": "Welcome to Gboard clipboard, any text you copy will be saved here.",
+  "extensionId": "ext_mxtz1boj_goq6",
+  "extensionFile": "extension.js",
+  "iconFile": "icon.png",
+  "docsURI": "tts",
+  "sampleProject": "tts",
+  "reviewStatus": "unreviewed",
+  "uploadDate": "2026-12-19T05:23:15.233Z"
+}
