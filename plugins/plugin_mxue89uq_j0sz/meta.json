@@ -1,0 +1,16 @@
+{
+  "name": "BF++",
+  "author": "xxl",
+  "description": "Brainfuck++（2D）.bfpp",
+  "pluginId": "plugin_mxue89uq_j0sz",
+  "ext": "bfpp",
+  "pluginFile": "plugin.zip",
+  "icon": {
+    "kind": "emoji",
+    "value": "🧠"
+  },
+  "docsURI": "",
+  "sampleProject": "",
+  "reviewStatus": "unreviewed",
+  "uploadDate": "2026-12-19T12:28:33.124Z"
+}
